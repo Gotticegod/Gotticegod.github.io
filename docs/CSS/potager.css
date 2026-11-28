@@ -16,51 +16,59 @@
     position: sticky; /* la sidebar reste visible à l'écran pendant le défilement */
     top: 20px; /* position mini haut de l'écran */
     margin-bottom: 20px;
-    padding-top: clamp(50px, 5vw, 80px);
+    padding: 0;
 }
 .cal-potager th {
-    border-left: 3px solid #000000;
-    border-top: 3px solid #000000;
-    border-bottom: 3px solid #000000;
+    border-left: 1px solid #ffffff;
+    border-top: 3px solid #ffffff;
+    border-bottom: none;
     vertical-align: middle;
     font-size: clamp(1rem, 2vw, 2.5rem);
-    color: rgb(255, 255, 255);
+    color: #000;
     padding: clamp(5px, 1vw, 15px);
 }
 .cal-potager td {
-    border-right: 1px solid #000000;
-    border-bottom: 3px solid #000000;
+    border-right: 1px solid #ffffff;
+    border-bottom: 1px solid #ffffff;
     vertical-align: middle;
     font-size: clamp(0.8rem, 1.8vw, 2rem);
+    text-align: right;
     padding: clamp(5px, 1vw, 5px);
-    padding-left: 0px;
-    padding-right: 0px;
+    padding-left: 0%;
+    padding-right: 5px;
     margin: clamp(2px, 1vw, 5px);
 }     
 /* Première colonne */
-th:first-child {
-    border-right: 3px solid #000000; 
-    border-bottom: 3px solid #000000;
+.cal-potager th:first-child {
+    border-right: 3px solid #ffffff; 
+    border-bottom: 3px solid #ffffff;
     border-left: none;
     border-top: none;
 } 
-td:first-child {
-    border-right: 1px solid #000000;
-    border-left: 3px solid #000000;
+.cal-potager td:first-child {
+    border-right: 3px solid #ffffff;
+    border-left: none;
     padding-left: 5px;
 }
 /* Dernière colonne */
-td:last-child {
-    border-right: 3px solid #000000;
+.cal-potager th:last-child {
+    border-left: none;
 }
-tr:last-child td {
-    border-bottom: 3px solid #000000;
+.cal-potager td:last-child {
+    border-right: none;
 }
-.cal-potager .titre1, .cell1 {
-    text-align: center;
+.cal-potager tr:last-child td {
+    border-bottom: none;
 }
-.cal-potager .cell2 {
-    text-align: center;
+.cal-potager .titre1 span {
+    display: block;
+}
+.cal-potager .titre1 {
+    text-align: right;
+    background:                                                                
+        linear-gradient(rgb(225, 241, 2), rgb(225, 241, 2)) top left / 30% 34% no-repeat,
+        linear-gradient(rgb(12, 87, 226), rgb(12, 87, 226)) center left / 30% 34% no-repeat,
+        linear-gradient(rgb(3, 146, 3), rgb(3, 146, 3)) bottom left / 30% 34% no-repeat;
 }
 .cal-potager .titre2 {
     text-align: left;
@@ -69,13 +77,13 @@ tr:last-child td {
     /*transform-origin: bottom center;*/
 }
 .cal-potager a {
-    color: rgb(211, 104, 4);
+    color: rgb(0, 0, 0);
     font-weight: bold;
     text-decoration: none;
 }
 .cal-potager a:hover {
     color: rgb(204, 17, 17);
-    background-color: rgb(211, 104, 4);
+    background-color: rgb(0, 0, 0);
     font-weight: bold;
     text-decoration: none;
 }
@@ -91,5 +99,5 @@ tr:last-child td {
 }
 /* passage de la couleur si classe actif-lx détectée */
 .cell.actif-l1 { --l1: rgb(225, 241, 2); }
-.cell.actif-l2 { --l2: rgb(228, 67, 3); }
+.cell.actif-l2 { --l2: rgb(12, 87, 226); }
 .cell.actif-l3 { --l3: rgb(3, 146, 3); }

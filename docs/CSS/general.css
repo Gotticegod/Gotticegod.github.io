@@ -33,6 +33,7 @@ h1 { color: #f9fbfc; }
 main {
     flex: 1; /* prend tout l'espace restant après la sidebar */
     container-type: inline-size; /* pour utiliser les unités de taille conteneur sur ses éléments */
+    margin-bottom: 30px;
 }
 /* ============================================================*/
 /* =============      MAIN+SOMMAIRE+RECETTE       =============*/
@@ -42,7 +43,7 @@ main {
     max-width: 2500px; /* largeur maxi conteneur */
     margin: 0 auto; /* 0 marge haut/bas + auto centrage horizontal */
     padding: 20px; /* écart entre bord conteneur et intérieur conteneur */
-    gap: 30px; /* écart entre les enfants du conteneur */
+    gap: 50px; /* écart entre les enfants du conteneur */
 }
 
 /* ============================================================*/
@@ -57,8 +58,8 @@ main {
     padding: 8px;
     background-color: rgb(255, 255, 255);
     position:fixed;
-    bottom: 20px;
-    left: 20px;
+    bottom: 40px;
+    left: 40px;
     z-index: 1000; /* ordre d'empilement > plus valeur haute plus c'est au-dessus */
 }
 .bpnavig:hover {
