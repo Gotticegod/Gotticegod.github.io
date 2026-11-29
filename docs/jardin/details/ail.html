@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <link rel="stylesheet" href="/CSS/main.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ail</title>
+</head>
+
+<body>
+    <div class="conteneur">
+        <main>
+            <h1>Ail</h1>
+            <table class="detail-plant">                                                      
+                <colgroup>
+                        <col style="width: 20%">   <!-- Catégorie -->
+                        <col style="width: 80%">   <!-- Explications -->
+                </colgroup>
+                <tr>
+                    <td class="categ">Variétés : </td>
+                    <td class="details"></td>
+                </tr>
+                <tr>
+                    <td class="categ">Semis : </td>
+                    <td class="details"></td>
+                </tr>
+                <tr>
+                    <td class="categ">Plantation : </td>
+                    <td class="details"></td>
+                </tr>
+                <tr>
+                    <td class="categ">Entretien : </td>
+                    <td class="details"></td>
+                </tr>
+                <tr>
+                    <td class="categ">Récolte : </td>
+                    <td class="details"></td>
+                </tr>
+                <tr>
+                    <td class="categ">Climat : </td>
+                    <td class="details"></td>
+                </tr>
+            </table>
+
+            <a href="/jardin/jardin.html" class="bpnavig">&#8617 Retour</a>
+        </main>
+
+        <!-- ******************* Sommaire ******************* -->
+        <div id="sommaire"></div>
+        <!-- ******************* Sommaire ******************* -->
+        
+    </div>
+
+    <!-- Charge le script sommaire : defer = attend que le HTML soit prêt avant de s'exécuter -->
+    <script src="/sommaire.js" data-categorie="jardin" defer></script>
+</body>    
+</html>

@@ -101,3 +101,40 @@
 .cell.actif-l1 { --l1: rgb(225, 241, 2); }
 .cell.actif-l2 { --l2: rgb(12, 87, 226); }
 .cell.actif-l3 { --l3: rgb(3, 146, 3); }
+
+
+/* ============================================================*/
+/* =============       DETAILS PLANTATIONS        =============*/
+/* ============================================================*/
+
+.detail-plant {
+    table-layout: fixed;    /* respecte les largeurs définies */
+    width: 100%;
+    background: rgba(204, 17, 17, 0.733); /* fond rouge avec 90% d'opacité */
+    padding: 10px; /* écart entre bord et intérieur */
+    border-collapse: separate;
+    border-spacing: 0; /* supprime les espaces entre les cellules */
+    border: 2px solid #ccc;
+    border-radius: 20px; /* coins arrondis */
+    overflow: hidden; /* clippe les fonds des coins arrondis */
+    height: fit-content; /* hauteur s'ajuste au contenu */
+    position: sticky; /* la sidebar reste visible à l'écran pendant le défilement */
+    top: 20px; /* position mini haut de l'écran */
+    margin-bottom: 20px;
+    padding: 0;
+}
+.detail-plant td {
+    border-right: 1px solid #ffffff;
+    border-bottom: 1px solid #ffffff;
+    vertical-align: middle;
+    font-size: clamp(0.8rem, 1.8vw, 2rem);
+    text-align: left;
+    padding: clamp(5px, 1vw, 5px);
+    padding-left: 5px;
+    padding-right: 5px;
+    margin: clamp(2px, 1vw, 5px);
+}
+.detail-plant .categ {                                            
+    font-size: clamp(1rem, 2vw, 2.2rem);
+    text-align: center;                     
+}                                         
