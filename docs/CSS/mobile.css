@@ -1,7 +1,7 @@
 
 
 /* Affichage sur mobile */
-@media (max-width: 768px) { /* si l'écran fait moins de 1000px */
+@media (max-width: 1000px) { /* si l'écran fait moins de 1000px */
     .conteneur {
         flex-direction: column; /* place les enfants l'un au-dessus de l'autre */
         padding: 10px;
