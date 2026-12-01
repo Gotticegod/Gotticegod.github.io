@@ -42,7 +42,8 @@
     border-radius: 8px; /* coins arrondis */
 }
 .sidebar summary::before { /* La flèche personnalisée */
-    content: "▶";              /* triangle fermé */
+    /*content: "▶";              /* triangle fermé */
+    content: "\25B6\FE0E";
     display: inline-block;
     margin-right: 8px;
     font-size: 1.5rem;

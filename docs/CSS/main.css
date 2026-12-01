@@ -2,9 +2,9 @@
 /* =============     APPEL DE TOUS LES CSS        =============*/
 /* ============================================================*/
 
-@import url("general.css?v=3");
-@import url("ingredients.css?v=3");
-@import url("potager.css?v=3");
-@import url("recettes.css?v=3");
-@import url("sommaire.css?v=3");
-@import url("mobile.css?v=3");
+@import url("general.css");
+@import url("ingredients.css");
+@import url("potager.css");
+@import url("recettes.css");
+@import url("sommaire.css");
+@import url("mobile.css");

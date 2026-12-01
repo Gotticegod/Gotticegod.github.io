@@ -19,11 +19,10 @@
     padding: 0;
 }
 .cal-potager th {
-    border-left: 1px solid #ffffff;
-    border-top: 3px solid #ffffff;
-    border-bottom: none;
-    vertical-align: middle;
-    font-size: clamp(1rem, 2vw, 2.5rem);
+    border-right: 1px solid #ffffff;
+    border-bottom: 3px solid #ffffff;
+    border-top: none;  
+    font-size: clamp(1rem, 2.5vw, 3.5rem);
     color: #000;
     padding: clamp(5px, 1vw, 15px);
 }
@@ -52,7 +51,7 @@
 }
 /* Dernière colonne */
 .cal-potager th:last-child {
-    border-left: none;
+    border-right: none;
 }
 .cal-potager td:last-child {
     border-right: none;
@@ -71,10 +70,16 @@
         linear-gradient(rgb(3, 146, 3), rgb(3, 146, 3)) bottom left / 30% 34% no-repeat;
 }
 .cal-potager .titre2 {
-    text-align: left;
-    writing-mode: vertical-lr;
+    text-align: center;
+    vertical-align: bottom;
+    padding: 0;          
+}
+.cal-potager .titre2 span {
+    display: inline-block;
+    writing-mode: vertical-rl;
     transform: rotate(180deg);
-    /*transform-origin: bottom center;*/
+    text-align: center;
+    padding: 5px 0;
 }
 .cal-potager a {
     color: rgb(0, 0, 0);

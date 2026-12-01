@@ -16,8 +16,6 @@ function devCatSommaire(categorie) {
     });
 }
 
-
-
 // Quand la page est entièrement chargée et prête
 document.addEventListener("DOMContentLoaded", function() {
     // fetch() = demande au navigateur d'aller chercher un fichier
@@ -47,3 +45,14 @@ document.addEventListener("DOMContentLoaded", function() {
             console.error("Erreur chargement menu :", error);
         });
 });
+
+if (document.querySelector(".sommaire")!=null) {
+const bpretour = document.querySelector(".bpnavig");
+const sommaire = document.querySelector(".sommaire");
+
+const obs = new IntersectionObserver(([entry]) => {
+    bpretour.style.opacity = entry.isIntersecting ? "0" : "1";
+    bpretour.style.pointerEvents = entry.isIntersecting ? "none" : "auto";
+}, { threshold: 0.1 });  // déclenche dès que 10% du sommaire est visible
+obs.observe(sommaire);
+}
