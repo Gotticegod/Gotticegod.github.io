@@ -1,0 +1,247 @@
+[
+    {
+        "id": "tomates",
+        "nom": "Tomates",
+        "image": "/images/pasdephoto.png",
+        "variete": "Cœur de Bœuf, Roma, Cerise, variétés anciennes résistantes chaleur",
+        "semis": "Mi-fév à mars intérieur (20°C). Repiquage godets à 2 vraies feuilles. Mise en place mi-mai après gelées",
+        "plantation": "60-80cm entre pieds, 1m rangs. Tuteurer immédiatement. Paillage 10cm. Enterrer 1/3 tige",
+        "entretien": "Ébourgeonner. Effeuiller bas. Bouillie bordelaise préventive mildiou. Arrosage 2-3L/pied/semaine au pied",
+        "recolte": "Mi-juin à fin oct. Rentrer fruits verts avant gelées pour mûrir intérieur",
+        "climat": "Ombrage 30% canicule. Variétés résistantes plus de 35°C. Paillage obligatoire"        
+    },
+    {
+        "id": "courgettes",
+        "nom": "Courgettes",
+        "image": "/images/pasdephoto.png",
+        "variete": "Noire de Milan, Gold Rush, Ronde de Nice, Cascador",
+        "semis": "Mi-avril intérieur. Plein air mi-mai à mi-juin (sol plus de 15°C)",
+        "plantation": "1m²/pied. Butte compost. Paillage noir ou paille 15cm",
+        "entretien": "Supprimer feuilles basses. Pollinisation manuelle si besoin. Arrosage 3-5L/pied/semaine au pied, jamais feuilles",
+        "recolte": "Mi-juin à fin oct. À 15-20cm. Cueillette fréquente = plus productive",
+        "climat": "Ombrage après-midi canicule. Arrêter si plus de 40°C (pollen stérile)"        
+    },
+    {
+        "id": "concombres",
+        "nom": "Concombres",
+        "image": "/images/pasdephoto.png",
+        "variete": " Vert Petit de Paris, Marketmore, Delikatess (cornichons)",
+        "semis": " Mi-avril intérieur. Plein air mi-mai à mi-juin.",
+        "plantation": " Tuteur obligatoire (filet/corde). 50cm entre pieds. Paillage.",
+        "entretien": " Tailler après 5 feuilles. Arrosage quotidien été (4-6L/pied). Stress hydrique = amertume.",
+        "recolte": " Mi-juin à mi-sept. Tous les 2-3 jours.",
+        "climat": " Très sensible sécheresse. Ombrage 50% si plus de 35°C."
+    
+    },
+    {
+        "id": "pdt",
+        "nom": "Pommes de terre",
+        "image": "/images/pasdephoto.png",
+        "variete": " Charlotte (primeur), Bintje (conservation), Amandine, Vitelotte",
+        "semis": " Mi-mars sous voile (primeur). Avril (principale). Tubercules germés, yeux vers haut. 30cm plants, 60cm rangs, 10-15cm profondeur.",
+        "plantation": "",
+        "entretien": " Butter 2 fois (15cm puis 25cm). Paillage 20cm. Arrosage modéré sauf floraison. Stop 2 sem avant récolte.",
+        "recolte": " Mi-juin primeur (feuilles vertes). Octobre conservation (feuilles jaunes).",
+        "climat": " Paillage crucial été. Variétés précoces échappent sécheresse."
+    },
+    {
+        "id": "radis",
+        "nom": "Radis",
+        "image": "/images/pasdephoto.png",
+        "variete": " 18 Jours, Gaudry, Rose de Chine, De Pentecôte",
+        "semis": " Mi-fév à sept, tous les 15 jours. Lignes 15cm, 1-2cm profondeur.",
+        "plantation": "",
+        "entretien": " Éclaircir à 3cm. Arrosage constant (creux/piquant sinon). Ombrage été.",
+        "recolte": " 20-30 jours après semis. Ne pas attendre (devenus piquants).",
+        "climat": " Ombrage 50% juil-août. Semis sous abri dès mi-fév."
+    },
+    {
+        "id": "radishiver",
+        "nom": "Radis d'hiver",
+        "image": "/images/pasdephoto.png",
+        "variete": " Noir Long d'Hiver, Noir Rond, Rose d'Hiver de Chine, Violet de Gournay",
+        "semis": " Août à mi-octobre (limite Sarthe). Lignes 30cm, 2cm profondeur. Éclaircir à 10cm.",
+        "plantation": "",
+        "entretien": " Paillage. Arrosage 3L/m²/semaine.",
+        "recolte": " Déc à fév. Avant grosses gelées ou pailler 30cm. Conservation cave/sable.",
+        "climat": " Râpé, cuit, soupe. Plus doux que radis printemps."
+    },
+    {
+        "id": "salades",
+        "nom": "Salades",
+        "image": "/images/pasdephoto.png",
+        "variete": " Printemps  Reine de Mai, Gotte. Été  Crapaudine, Batavia, Romaine. Hiver  Val d'Orge, Rougette de Montpellier.",
+        "semis": " Fév à sept, échelonné tous les 15 jours. 25cm entre pieds.",
+        "plantation": "",
+        "entretien": " Paillage léger. Arrosage 2L/m² matin. Ombrage 50% juil-août.",
+        "recolte": " 45-60 jours. Couper au pied ou feuille à feuille.",
+        "climat": " Variétés été montent moins. Hiver sous tunnel = récolte jan-mars."
+    },
+    {
+        "id": "haricotsverts",
+        "nom": "Haricots verts",
+        "image": "/images/pasdephoto.png",
+        "variete": " Mangetout, Beurre, Sans parchemin (Borlot, Phaséole) Reine de Mai, Gotte. Été  Crapaudine, Batavia, Romaine. Hiver  Val d'Orge, Rougette de Montpellier.",
+        "semis": " Mi-mai à mi-juillet (sol plus de 15°C). Tous les 15 jours. 40cm rangs, 10cm plants, 3-4cm profondeur.",
+        "plantation": "",
+        "entretien": " Butter à 20cm. Tuteur si grimpant. Arrosage 3L/m²/semaine. Floraison = crucial.",
+        "recolte": " Juil-oct. Avant grains visibles. Tous les 2-3 jours.",
+        "climat": " Stop semis si canicule annoncée (plus de 35°C = stérilité pollen)."
+    },
+    {
+        "id": "carottes",
+        "nom": "Carottes",
+        "image": "/images/pasdephoto.png",
+        "variete": " Nantaise (primeur), Touchon (goût), Noire Longue (conservation) Reine de Mai, Gotte. Été  Crapaudine, Batavia, Romaine. Hiver  Val d'Orge, Rougette de Montpellier.",
+        "semis": " Mi-fév à juin (primeur). Juillet (conservation). Sol fin sans cailloux.",
+        "plantation": "",
+        "entretien": " Éclaircir à 5cm puis 10cm. Paillage fin. Arrosage 2-3L/m²/semaine constant.",
+        "recolte": " Mai à déc. Primeur 60 jours. Conservation 90-120 jours.",
+        "climat": " Paillage garde humidité. Semis juillet possible avec arrosage régulier."
+    },
+    {
+        "id": "melons",
+        "nom": "Melons",
+        "image": "/images/pasdephoto.png",
+        "variete": " Charentais, Petit Gris de Rennes (rustique), Cavaillon Reine de Mai, Gotte. Été  Crapaudine, Batavia, Romaine. Hiver  Val d'Orge, Rougette de Montpellier.",
+        "semis": " Avril intérieur (25°C). Plein air mi-mai à juin sous voile.",
+        "plantation": " 1m²/pied. Plein sud. Paillage noir (réchauffe sol).",
+        "entretien": " Pincer après 5 feuilles. Garder 3-4 fruits/pied. Arrosage 4L/pied/semaine. Stop 1 sem avant récolte.",
+        "recolte": " Juil-sept. Pédicelle se détache. Parfum intense.",
+        "climat": " Voile forçage indispensable en Sarthe. Variétés précoces recommandées."
+    },
+    {
+        "id": "betteraves",
+        "nom": "Betteraves",
+        "image": "/images/pasdephoto.png",
+        "variete": " Rouge Plate d'Égypte, Ronde Rouge, Jaune, Blanche Reine de Mai, Gotte. Été  Crapaudine, Batavia, Romaine. Hiver  Val d'Orge, Rougette de Montpellier.",
+        "semis": " Avril à juillet. Lignes 30cm, 2-3cm profondeur. Éclaircir à 10cm.",
+        "plantation": "",
+        "entretien": " Paillage. Arrosage 3L/m²/semaine régulier (évite cercles boisés).",
+        "recolte": " Juil-déc. Avant grosses gelées. Conservation en sable frais.",
+        "climat": " Très rustique, résiste -5°C. Paillage prolonge récolte."
+    },
+    {
+        "id": "mâche",
+        "nom": "Mâche",
+        "image": "/images/pasdephoto.png",
+        "variete": " Verte de Cambrai, Ronde Marolles, Grosse Graine Reine de Mai, Gotte. Été  Crapaudine, Batavia, Romaine. Hiver  Val d'Orge, Rougette de Montpellier.",
+        "semis": " Août à octobre. Volée ou lignes 15cm. Éclaircir à 5cm.",
+        "plantation": "",
+        "entretien": " Désherbage jeune. Arrosage modéré.",
+        "recolte": " Oct à avril. Rosette complète au couteau. Résiste -10°C.",
+        "climat": " Légume hiver idéal Sarthe. Reste en terre, récolte selon besoin."
+    },
+    {
+        "id": "poireaux",
+        "nom": "Poireaux",
+        "image": "/images/pasdephoto.png",
+        "variete": " Bleu de Solaise (hiver), Monstrueux d'Elbeuf (gros), Carantan Reine de Mai, Gotte. Été  Crapaudine, Batavia, Romaine. Hiver  Val d'Orge, Rougette de Montpellier.",
+        "semis": " Fév-mars abri. Mi-mai à juin pépinière. Repiquage juin-juillet.",
+        "plantation": " Racines coupées à 10cm, feuilles à 15cm. Trou 15cm profond. 15cm plants, 30cm rangs.",
+        "entretien": " Butter 2-3 fois pour blanchir. Paillage hiver 20cm. Arrosage 3L/m²/semaine.",
+        "recolte": " Oct à avril. Au fur et à mesure. Résiste -15°C paillé.",
+        "climat": ""
+    },
+    {
+        "id": "chouxhiver",
+        "nom": "Choux d'hiver",
+        "image": "/images/pasdephoto.png",
+        "variete": " Choux de Bruxelles (Curlus), Choux frisés (Vert Dauphin), Milan (Dormillou)",
+        "semis": " Mai-juin pépinière ombrée. Plantation juin-juillet. 50cm entre pieds.",
+        "plantation": "",
+        "entretien": " Butter. Paillage. Filet anti-pieride obligatoire. Arrosage 4L/m²/semaine.",
+        "recolte": " Nov-avril. Brussels  bas vers haut. Frisés  feuilles externes.",
+        "climat": " Très rustiques -10°C. Goût amélioré par le gel."
+    },
+    {
+        "id": "epinards",
+        "nom": "Epinards",
+        "image": "/images/pasdephoto.png",
+        "variete": " Géant d'Hiver, Viking, Monstrueux de Viroflay",
+        "semis": " Août-oct (hiver). Fév-mars (printemps). Lignes 25cm. Éclaircir à 15cm.",
+        "plantation": "",
+        "entretien": " Paillage. Arrosage 3L/m²/semaine. Monte en graines si sec ou chaud.",
+        "recolte": " Oct-jan (hiver). Avril-juin (printemps). Feuilles une à une.",
+        "climat": " Aime frais. Ombrage si plus de 25°C. Variétés hiver très rustiques."
+    },
+    {
+        "id": "feves",
+        "nom": "Fèves",
+        "image": "/images/pasdephoto.png",
+        "variete": " Aquadulce (hiver), Sevillane, Super Marconi",
+        "semis": " Oct-nov (hiver, Sarthe OK). Fév-mars (printemps). 5cm profondeur. 20cm plants, 50cm rangs.",
+        "plantation": "",
+        "entretien": " Tuteur si vent. Pincer sommet après 5 étages (anti-pucerons). Fixe azote (engrais gratuit).",
+        "recolte": " Mai-juin. Gousses 15cm. Jeunes avec peau, grosses écosser.",
+        "climat": " Hiver doux Sarthe = plantation automne OK. Très rustique -10°C. bas vers haut. Frisés  feuilles externes."
+    },
+    {
+        "id": "navets",
+        "nom": "Navets",
+        "image": "/images/pasdephoto.png",
+        "variete": " Rouge Plat Hâtif, Blanc Hâtif, De Nancy, Jaune Boule d'Or",
+        "semis": " Mars-juin (printemps). Août-oct (hiver). Lignes 20cm. Éclaircir à 10cm.",
+        "plantation": "",
+        "entretien": " Paillage. Arrosage 3L/m²/semaine (évite creux/bois).",
+        "recolte": " Mai-juil (printemps). Oct-jan (hiver). Jeunes = plus tendres.",
+        "climat": " Variétés hiver résistent -8°C paillées. Semis oct possible Sarthe."
+    },
+    {
+        "id": "oignonshiver",
+        "nom": "Oignons d'hiver",
+        "image": "/images/pasdephoto.png",
+        "variete": " Jaune Hâtif, Rouge de Brunswick, Blanche Hâtive",
+        "semis": "",
+        "plantation": " Sept-octobre en bulbilles. 5cm profondeur. 10cm plants, 25cm rangs.",
+        "entretien": " Désherbage. PAS de paillage (pourriture). Sol drainé. Arrosage modéré, stop 1 mois avant récolte.",
+        "recolte": " Mai-juil. Feuilles jaunes. Séchage 2 semaines suspendu.",
+        "climat": " Très rustique Sarthe. Hiver doux = croissance continue."
+    },
+    {
+        "id": "ail",
+        "nom": "Ail (caïeux)",
+        "image": "/images/pasdephoto.png",
+        "variete": " Violet de Cadours (automne), Blanc de Lomagne, Germidour (rose)",
+        "semis": " Chaque gousse d'ail = 1 caïeu. 1 tête = 8-12 caïeux. 1 caïeu planté = 1 tête récoltée.",
+        "plantation": " Oct-nov (ail violet). Fév-mars (ail blanc). Séparer gousses. Pointe vers le haut. 2-3cm profondeur. 10-15cm plants, 25cm rangs.",
+        "entretien": " Désherbage. Paillage léger hiver. Arrosage modéré, stop mai pour séchage.",
+        "recolte": " Juin-juil. Feuilles jaunes. Arracher, sécher 2-3 sem suspendu. Conservation 6-8 mois.",
+        "climat": " Ail de plantation (jardinerie) et non ail supermarché (traité anti-germination)."
+    },
+    {
+        "id": "echalotes",
+        "nom": "Echalotes",
+        "image": "/images/pasdephoto.png",
+        "variete": " Grise de Bretagne (Longor), Rouge de Jersey, Jaune de Hollande",
+        "semis": "",
+        "plantation": " Oct-nov (grise). Fév-mars (couleur). Bulbes entiers, pointe vers haut. 3-4cm profondeur. 15cm plants, 30cm rangs.",
+        "entretien": " Sol bien drainé (pourriture si humide). Désherbage. PAS de paillage. Arrosage minimal, stop 1 mois avant récolte.",
+        "recolte": " Mai-juin. Feuilles jaunes. Séchage 2-3 semaines. Conservation 8-10 mois en cageot aéré.",
+        "climat": " Grise = très rustique Sarthe. Rouge = un peu moins, pailler hiver."
+    },
+    {
+        "id": "lavande",
+        "nom": "lavande",
+        "image": "/images/pasdephoto.png",
+        "variete": " Lavande vraie/angustifolia (Hidcote, Munstead, Maillette — la plus rustique, -15°C), Lavandin (Grosso, super — plus grand, parfumintense), Lavande stéchécade (papillon, feuillage argenté)",
+        "semis": " Possible mais long (stratification à froid 3-4 semaines au frigo avant semis de printemps). En pratique, multiplier par bouturage (juil-août)ou marcottage (printemps) — bien plus fiable.",
+        "plantation": " Mars-mai (printemps) ou sept-octobre (automne). Plein soleil impératif. Sol pauvre, calcaire et TRÈS drainé (sabler/gravier enprofondeur, buttes sur terrain argileux sarthois). 40-60cm entre pieds. Ne jamais amender (ni compost ni fumier).",
+        "entretien": " Presque aucun. Arrosage nul une fois installée (résiste sécheresse Sarthe). Tailler après floraison (août-sept) en dôme, sans couperdans le bois vieux. Pas de paillage organique au pied (pourriture)  préférer gravier/pouzzolane. Apporter un peu de chaux/cendre si sol acide.",
+        "recolte": " Floraison juin-août (pic juillet). Couper les tiges à la base des épis quand les premières fleurs du bas s'ouvrent. Sécher en bouquets têteen bas, à l'ombre et aéré, 2-3 semaines.",
+        "climat": " Ennemi n°1 = humidité stagnante des hivers océaniques. Planter sur butte drainée et en pente sud. Rustique -15°C (angustifolia). Le"
+    },
+    {
+        "id": "thym",
+        "nom": "thym",
+        "image": "/images/pasdephoto.png",
+        "variete": " Thym commun (feuilles pour cuisine), Thym citron (parfum citronné, un peu moins rustique), Thym serpolet (tapissant, rustique -20°C,couvre-sol et fleurs comestibles)",
+        "semis": " Possible mais très lent (germination 2-4 semaines, plants fins). En pratique  bouturage (juin-août), marcottage (tiges couchées au sol,printemps) ou division de touffe (mars ou sept-octobre) — bien plus simple et fiable.",
+        "plantation": " Mars-mai (printemps) ou sept-octobre (automne). Plein soleil impératif. Sol pauvre, calcaire et EXTRÊMEMENT drainé (mélange terre+ gros sable/gravier, sur butte en terrain argileux sarthois). 25-30cm entre pieds. Jamais de compost ni fumier (dilue le parfum, tue la plante).",
+        "entretien": " Quasi nul. Zéro arrosage une fois repris (même en canicule). Tailler après floraison (août-sept) en coupant le vert seulement — le thymne repousse pas sur le bois nu, remplacer la touffe (3-5 ans) par division/bouturage. Pas de paillage organique au pied  gravier ou ardoise.Cendre ou chaux si sol acide.",
+        "recolte": " Mai à septembre, au fil des besoins (feuilles). Meilleure concentration d'huiles essentielles juste avant la floraison (juin-juillet)  couper lessommités 10cm. Sécher en bouquets tête en bas à l'ombre, ou congeler en bac à glaçons dans l'huile. Se congèle très bien, se sèche moins bien(perte d'arôme).",
+        "climat": " Comme la lavande, l'ennemi n°1 = humidité hivernale stagnante. Sur butte drainée, plein sud, il supporte -15°C (serpolet -20°C). Les étésde plus en plus secs de la Sarthe lui sont favorables. Idéal en bordure d'allée ou entre les dalles."
+    }
+
+]
+

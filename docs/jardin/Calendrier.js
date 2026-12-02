@@ -27,12 +27,7 @@ function Nbmois(str) {
     });
 }
 
-//const listePotager = [
-//    { nom: "Courgettes", lien: "/jardin/details/courgettes.html", semis: "4-6", repiquage: "5-7", recolte: "7-10" },
-//    { nom: "Tomates", lien: "/jardin/details/tomates.html", semis: "3-7", repiquage: "5-7", recolte: "6-10" },
-//    { nom: "P.d.T", lien: "/jardin/details/pdt.html", semis: "", repiquage: "", recolte: "" },
-//];
-fetch("/jardin/data.json")
+fetch("/jardin/datacal.json")
     .then(res => res.json())
     .then(listePotager => {
         const tbody = document.querySelector("#calendrier tbody");
@@ -42,7 +37,7 @@ fetch("/jardin/data.json")
 
             // création 1ère cellule avec nom & lien
             const tdNom = document.createElement("td");
-            tdNom.innerHTML = `<a href="${elmt.lien}">${elmt.nom}</a>`;
+            tdNom.innerHTML = `<a href="/jardin/details.html?id=${elmt.id}">${elmt.nom}</a>`;
             tr.appendChild(tdNom);
 
             // 12 cellules vides (les lignes sont créées en CSS)

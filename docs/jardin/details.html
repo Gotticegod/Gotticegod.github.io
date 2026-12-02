@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <link rel="stylesheet" href="/CSS/main.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Détails de la plantation</title>
+</head>
+
+<body>
+    <div class="conteneur">
+        <main id="fiche"></main>
+
+        <!-- ******************* Sommaire ******************* -->
+        <div class="sommaire" id="sommaire"></div>
+        <!-- ******************* Sommaire ******************* -->
+        
+    </div>
+
+    <!-- Charge le script sommaire : defer = attend que le HTML soit prêt avant de s'exécuter -->
+    <script src="/jardin/detailsplant.js" defer></script>
+    <script src="/sommaire.js" data-categorie="jardin" defer></script>
+</body>    
+</html>

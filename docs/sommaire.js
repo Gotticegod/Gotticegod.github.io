@@ -46,13 +46,27 @@ document.addEventListener("DOMContentLoaded", function() {
         });
 });
 
-if (document.querySelector(".sommaire")!=null) {
-const bpretour = document.querySelector(".bpnavig");
-const sommaire = document.querySelector(".sommaire");
+// Attendre que la fiche soit générée avant de chercher le bouton
+document.addEventListener("fichePrete", () => {
+    CacherBpretour();
+});
 
-const obs = new IntersectionObserver(([entry]) => {
-    bpretour.style.opacity = entry.isIntersecting ? "0" : "1";
-    bpretour.style.pointerEvents = entry.isIntersecting ? "none" : "auto";
-}, { threshold: 0.1 });  // déclenche dès que 10% du sommaire est visible
-obs.observe(sommaire);
+// Si la page est déjà prête on peut chercher le bouton
+if (document.querySelector(".bpnavig")) {
+    CacherBpretour();
+}
+
+function CacherBpretour() {
+    if (document.querySelector(".sommaire")!=null) {
+        if (document.querySelector(".bpnavig")!=null) {
+            const sommaire = document.querySelector(".sommaire");
+            const bpretour = document.querySelector(".bpnavig");
+
+            const obs = new IntersectionObserver(([entry]) => {
+                bpretour.style.opacity = entry.isIntersecting ? "0" : "1";
+                bpretour.style.pointerEvents = entry.isIntersecting ? "none" : "auto";
+            }, { threshold: 0.1 });  // déclenche dès que 10% du sommaire est visible
+            obs.observe(sommaire);
+        }
+    }
 }
