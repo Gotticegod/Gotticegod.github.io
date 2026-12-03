@@ -27,7 +27,7 @@ function Nbmois(str) {
     });
 }
 
-fetch("/jardin/datacal.json")
+fetch("/jardin/CalendrierData.json")
     .then(res => res.json())
     .then(listePotager => {
         const tbody = document.querySelector("#calendrier tbody");
@@ -45,9 +45,24 @@ fetch("/jardin/datacal.json")
             for (let Mois = 1; Mois <= 12; Mois++) {
                 const td = document.createElement("td");
                 td.className = `cell cellM${Mois}`;
-                if (Nbmois(elmt.semis).includes(Mois))      td.classList.add("actif-l1");
-                if (Nbmois(elmt.repiquage).includes(Mois))  td.classList.add("actif-l2");
-                if (Nbmois(elmt.recolte).includes(Mois))    td.classList.add("actif-l3");
+                const tips = []; // variable tableau récupération des tips
+                
+                if (Nbmois(elmt.semis).includes(Mois)) {
+                    td.classList.add("actif-l1");
+                    if (elmt.Tsemis != "") tips.push(elmt.Tsemis);
+                }
+                if (Nbmois(elmt.repiquage).includes(Mois)) {
+                    td.classList.add("actif-l2");
+                    if (elmt.Trepiq != "") tips.push(elmt.Trepiq);
+                }
+                if (Nbmois(elmt.recolte).includes(Mois)) {
+                    td.classList.add("actif-l3");
+                    if (elmt.Trecolte != "") tips.push(elmt.Trecolte);
+                }
+                if (tips.length>0) { // si au moins 1 tip est présent
+                    td.classList.add("tip"); // ajout classe tip
+                    td.dataset.tip = tips.join("\n"); // concaténation des tips avec séparateur \n
+                }
                 tr.appendChild(td);
             }
             tbody.appendChild(tr);

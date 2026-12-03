@@ -177,6 +177,7 @@ img[src*="ingr/"] {
   opacity: 0;
   z-index: 10;
   transition: opacity 0.2s;
+  white-space: pre-line;  /* respecte les \n */
 }
 
 /* Apparition au survol */

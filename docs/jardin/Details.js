@@ -1,7 +1,7 @@
 // Récupère l'id depuis l'URL : details.html?id=courgettes
 const id = new URLSearchParams(window.location.search).get("id");
 
-fetch("/jardin/dataplant.json")
+fetch("/jardin/DetailsData.json")
     .then(res => res.json())
     .then(dataplant => {
         const plantations = dataplant.find(l => l.id === id);
@@ -46,9 +46,13 @@ fetch("/jardin/dataplant.json")
                     <td class="categ">Climat : </td>
                     <td class="details">${plantations.climat}</td>
                 </tr>
+                <tr>
+                    <td class="categ">Important : </td>
+                    <td class="details">${plantations.important}</td>
+                </tr>
             </table>
 
-            <a href="/jardin/jardin.html" class="bpnavig">&#8617;&#xFE0E; Retour</a>
+            <a href="/jardin/calendrier.html" class="bpnavig">&#8617;&#xFE0E; Retour</a>
         `;
         document.dispatchEvent(new Event("fichePrete"));
     });

@@ -1,0 +1,142 @@
+[
+    { "nom": "Courgettes", "id": "courgettes", "semis": "4-6", "repiquage": "5", "recolte": "6-10",
+        "Tsemis": "",
+        "Trepiq": "",
+        "Trecolte": ""
+    },
+    { "nom": "Tomates", "id": "tomates", "semis": "2-5", "repiquage": "5", "recolte": "6-10",
+        "Tsemis": "",
+        "Trepiq": "",
+        "Trecolte": ""
+    },
+    { "nom": "Pommes de Terre", "id": "pdt", "semis": "3-4", "repiquage": "4", "recolte": "6-10",
+        "Tsemis": "",
+        "Trepiq": "",
+        "Trecolte": ""
+    },
+    { "nom": "Concombres", "id": "concombres", "semis": "4-6", "repiquage": "5", "recolte": "6-9",
+        "Tsemis": "",
+        "Trepiq": "",
+        "Trecolte": ""
+    },
+    { "nom": "Radis", "id": "radis", "semis": "2-9", "repiquage": "", "recolte": "3-11",
+        "Tsemis": "",
+        "Trepiq": "",
+        "Trecolte": ""
+    },
+    { "nom": "Salades", "id": "salades", "semis": "2-9", "repiquage": "", "recolte": "3-12",
+        "Tsemis": "",
+        "Trepiq": "",
+        "Trecolte": ""
+    },
+    { "nom": "Haricots verts", "id": "haricotsverts", "semis": "5-7", "repiquage": "", "recolte": "7-10",
+        "Tsemis": "",
+        "Trepiq": "",
+        "Trecolte": ""
+    },
+    { "nom": "Carottes", "id": "carottes", "semis": "2-6", "repiquage": "7", "recolte": "5-12",
+        "Tsemis": "",
+        "Trepiq": "",
+        "Trecolte": ""
+    },
+    { "nom": "Melons", "id": "melons", "semis": "4-5", "repiquage": "5", "recolte": "7-9",
+        "Tsemis": "",
+        "Trepiq": "",
+        "Trecolte": ""
+    },
+    { "nom": "Betteraves", "id": "betteraves", "semis": "4-7", "repiquage": "", "recolte": "7-12",
+        "Tsemis": "",
+        "Trepiq": "",
+        "Trecolte": ""
+    },
+    { "nom": "Mâche", "id": "mache", "semis": "8-10", "repiquage": "", "recolte": "1-4,10-12",
+        "Tsemis": "",
+        "Trepiq": "",
+        "Trecolte": ""
+    },
+    { "nom": "Poireaux", "id": "poireaux", "semis": "2", "repiquage": "5-6", "recolte": "1-4,10-12",
+        "Tsemis": "",
+        "Trepiq": "",
+        "Trecolte": ""
+    },
+    { "nom": "Choux d'hiver", "id": "chouxhiver", "semis": "5-6", "repiquage": "", "recolte": "1-4,11-12",
+        "Tsemis": "",
+        "Trepiq": "",
+        "Trecolte": ""
+    },
+    { "nom": "Epinards", "id": "epinards", "semis": "2-3,8-10", "repiquage": "", "recolte": "1,4-6,10-12",
+        "Tsemis": "",
+        "Trepiq": "",
+        "Trecolte": ""
+    },
+    { "nom": "Fèves", "id": "feves", "semis": "2-3,10-11", "repiquage": "", "recolte": "5-6",
+        "Tsemis": "",
+        "Trepiq": "",
+        "Trecolte": ""
+    },
+    { "nom": "Navets", "id": "navets", "semis": "3-6,8-10", "repiquage": "", "recolte": "1,5-7,10-12",
+        "Tsemis": "",
+        "Trepiq": "",
+        "Trecolte": ""
+    },
+    { "nom": "Oignons d'hiver", "id": "oignonshiver", "semis": "9-10", "repiquage": "", "recolte": "5-7",
+        "Tsemis": "",
+        "Trepiq": "",
+        "Trecolte": ""
+    },
+    { "nom": "Ail", "id": "ail", "semis": "10-11", "repiquage": "", "recolte": "6-7",
+        "Tsemis": "",
+        "Trepiq": "",
+        "Trecolte": ""
+    },
+    { "nom": "Echalotes", "id": "echalotes", "semis": "10-11", "repiquage": "", "recolte": "5-6",
+        "Tsemis": "",
+        "Trepiq": "",
+        "Trecolte": ""
+    },
+    { "nom": "Radis d'hiver", "id": "radishiver", "semis": "8-10", "repiquage": "", "recolte": "1-2,12",
+        "Tsemis": "",
+        "Trepiq": "",
+        "Trecolte": ""
+    },
+    { "nom": "Lavande", "id": "lavande", "semis": "", "repiquage": "3-5,9-10", "recolte": "6-8",
+        "Tsemis": "",
+        "Trepiq": "",
+        "Trecolte": ""
+    },
+    { "nom": "Thym", "id": "thym", "semis": "", "repiquage": "3-5,9-10", "recolte": "5-9",
+        "Tsemis": "",
+        "Trepiq": "",
+        "Trecolte": ""
+    },
+    { "nom": "Rhubarbe", "id": "rhubarbe", "semis": "", "repiquage": "1-3,10-12", "recolte": "2-6",
+        "Tsemis": "",
+        "Trepiq": "",
+        "Trecolte": ""
+    },
+    { "nom": "Framboises", "id": "framboises", "semis": "", "repiquage": "1-3,10-12", "recolte": "6-7,9-11",
+        "Tsemis": "",
+        "Trepiq": "",
+        "Trecolte": ""
+    },
+    { "nom": "Fraises", "id": "fraises", "semis": "9-10", "repiquage": "3-4", "recolte": "5-9",
+        "Tsemis": "",
+        "Trepiq": "",
+        "Trecolte": ""
+    },
+    { "nom": "Ciboulette", "id": "ciboulette", "semis": "3-5", "repiquage": "", "recolte": "4-11",
+        "Tsemis": "",
+        "Trepiq": "",
+        "Trecolte": ""
+    },
+    { "nom": "Persil", "id": "persil", "semis": "3-8", "repiquage": "", "recolte": "1-4,6-12",
+        "Tsemis": "",
+        "Trepiq": "",
+        "Trecolte": ""
+    },
+    { "nom": "Tomates Cerises", "id": "tomatescerises", "semis": "2-3", "repiquage": "5", "recolte": "7-10",
+        "Tsemis": "",
+        "Trepiq": "",
+        "Trecolte": ""
+    }
+]
