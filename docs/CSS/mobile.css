@@ -17,6 +17,12 @@
         position: static;
         aspect-ratio: 1;
     }
+    .fiche-img {
+        width: 100%;
+        height: auto;
+        position: static;
+        aspect-ratio: 1;
+    }
     /* Liens de navigation */
     .bpnavig {
         position: sticky; 

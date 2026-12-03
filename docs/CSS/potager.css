@@ -147,3 +147,17 @@
 .detail-plant .details {
      white-space: pre-line;   /* respecte \n et garde le retour à la ligne automatique */
 }                            
+
+/* ============================================================*/
+/* =============       IMAGES PLANTATION          =============*/
+/* ============================================================*/
+
+.fiche-img {
+    background: none;
+    padding: 0px; /* écart entre bord et intérieur */
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 20px; /* coins arrondis */
+    width: 100%;
+    height: width;
+    text-align: center;
+}
