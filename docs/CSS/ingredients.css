@@ -3,34 +3,56 @@
 /* ============================================================*/
 /* =============          INGREDIENTS             =============*/
 /* ============================================================*/
-.ingredients h2 {
+.ingredients h2, .cptnbpers {
     text-align: center;
-    margin-top: 0px;
+    margin-top: 0;
     margin-bottom: 5px;
     font-size: 2rem;
     color: #2c3e50;
     font-weight: bold;
 }
-.cptnbpers {
-    text-align: center;
-    margin-top: 0;
-    font-size: 2rem;
-    color: #2c3e50;
-    font-weight: bold;
+.ingredients h2 {
+    margin-bottom: 5px;
+}
+.cptnbpers button, .bpgauche, .bpdroit { /* boutons retour, lancer et compteurs nombre de personnes */
+    display: inline-flex;        /* le lien accepte height */
+    align-items: center;         /* centrage vertical */
+    justify-content: center;
+    font: inherit;               /* le bouton hérite de la police */
+    border: 2px solid #333;
+    cursor: pointer;             /* main au survol */
 }
 .cptnbpers button {
     height: clamp(0.75rem, 10cqi, 5rem);
     width: clamp(0.75rem, 10cqi, 5rem);
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    border: 2px solid #333;
     background: white;
-    font: inherit;
     font-size: clamp(0.75rem, 10cqi, 5rem);
-    cursor: pointer;             /* main au survol */
     border-radius: 50%;          /* boutons ronds */
     padding: clamp(0.75rem, 6cqi, 5rem);
+}
+.bpgauche, .bpdroit, .bp-replier {
+    font-size: clamp(0.75rem, 6cqi, 5rem);
+    appearance: none;            /* vire l'habillage natif du bouton */
+    text-decoration: none;
+    text-align: center;
+    box-sizing: border-box;
+    height: fit-content;
+    width: fit-content;
+    padding-inline: 5px;
+    border-radius: 5px;
+    color: #e74c3c;
+    background-color: #fff;
+    white-space: pre-line;   /* préserve les \n, collapse les espaces multiples */
+}
+.bp-replier {
+    display: block;
+    position: absolute;
+    left: 35%;
+    align-items: center;         /* centrage vertical */
+    justify-content: center;
+    font: inherit;               /* le bouton hérite de la police */
+    border: 2px solid #333;
+    cursor: pointer;
 }
 .barre-bp {
     display: flex;
@@ -45,31 +67,7 @@
     background: #2c3e50;            /* fond gris au survol */
     color: white;
 }
-.bpgauche,
-.bpdroit {
-    /* Ce qui normalise <a> et <button> */
-    display: inline-flex;        /* le lien accepte height */
-    align-items: center;         /* centrage vertical */
-    justify-content: center;
-    font: inherit;               /* le bouton hérite de la police */
-    font-size: clamp(0.75rem, 6cqi, 5rem);
-    appearance: none;            /* vire l'habillage natif du bouton */
-    text-decoration: none;
-    text-align: center;
-    box-sizing: border-box;
-    /* Le style en lui-même */
-    height: fit-content;
-    width: fit-content;
-    padding-inline: 5px;
-    border: 2px solid #333;
-    border-radius: 5px;
-    color: #e74c3c;
-    background-color: #fff;
-    cursor: pointer;
-    white-space: pre-line;   /* préserve les \n, collapse les espaces multiples */
-}
-.bpgauche:hover,
-.bpdroit:hover {
+.bpgauche:hover, .bpdroit:hover, .bp-replier:hover {
     background-color: #e74c3c;
     border-color: #e74c3c;
     color: #fff;
@@ -102,34 +100,7 @@
 .liste-ingredients.replier {
     max-height: 0;
 }
-.bp-replier {
-    display: block;
-    position: absolute;
-    left: 35%;
-    align-items: center;         /* centrage vertical */
-    justify-content: center;
-    font: inherit;               /* le bouton hérite de la police */
-    font-size: clamp(0.75rem, 6cqi, 5rem);
-    appearance: none;            /* vire l'habillage natif du bouton */
-    text-decoration: none;
-    text-align: center;
-    box-sizing: border-box;
-    /* Le style en lui-même */
-    height: fit-content;
-    width: fit-content;
-    padding-inline: 5px;
-    border: 2px solid #333;
-    border-radius: 5px;
-    color: #e74c3c;
-    background-color: #fff;
-    cursor: pointer;
-    white-space: pre-line;   /* préserve les \n, collapse les espaces multiples */
-}
-.bp-replier:hover {
-    background-color: #e74c3c;
-    border-color: #e74c3c;
-    color: #fff;
-}
+
 /* ============================================================*/
 /* =============       IMAGES INGREDIENTS         =============*/
 /* ============================================================*/

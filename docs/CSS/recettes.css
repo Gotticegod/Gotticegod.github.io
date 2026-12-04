@@ -30,10 +30,7 @@
     padding: clamp(5px, 1vw, 15px);
     margin: clamp(2px, 1vw, 5px);
 }
-.tableauliens .titre1, .cell1 {
-    text-align: center;
-}
-.tableauliens .titre2, .cell2 {
+.tableauliens .titre1, .cell1, .titre2, .cell2 {
     text-align: center;
 }
 .tableauliens .titre2 {
