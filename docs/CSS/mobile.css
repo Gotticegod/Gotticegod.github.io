@@ -17,6 +17,9 @@
         position: static;
         aspect-ratio: 1;
     }
+    .fiche-img {
+        width: 40%;
+    }
     /* Liens de navigation */
     .bpnavig {
         position: sticky; 

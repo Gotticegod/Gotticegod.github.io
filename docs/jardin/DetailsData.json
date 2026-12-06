@@ -2,7 +2,7 @@
     {
         "id": "tomates",
         "nom": "Tomates",
-        "image": "/images/pasdephoto.png",
+        "image": "/images/tomates.png",
         "variete": "Cœur de Bœuf, Roma, Cerise, variétés anciennes résistantes chaleur",
         "semis": "Mi-fév à mars intérieur (20°C).\nRepiquage godets à 2 vraies feuilles.\nMise en place mi-mai après gelées",
         "plantation": "60-80cm entre pieds, 1m rangs.\nTuteurer immédiatement.\nPaillage 10cm.\nEnterrer 1/3 tige",
@@ -14,7 +14,7 @@
     {
         "id": "courgettes",
         "nom": "Courgettes",
-        "image": "/images/pasdephoto.png",
+        "image": "/images/courgettes.png",
         "variete": "Noire de Milan, Gold Rush, Ronde de Nice, Cascador",
         "semis": "Mi-avril intérieur.\nPlein air mi-mai à mi-juin (sol plus de 15°C)",
         "plantation": "1m²/pied.\nButte compost.\nPaillage noir ou paille 15cm",
@@ -26,7 +26,7 @@
     {
         "id": "concombres",
         "nom": "Concombres",
-        "image": "/images/pasdephoto.png",
+        "image": "/images/concombres.png",
         "variete": " Vert Petit de Paris, Marketmore, Delikatess (cornichons)",
         "semis": " Mi-avril intérieur.\nPlein air mi-mai à mi-juin.",
         "plantation": " Tuteur obligatoire (filet/corde).\n50cm entre pieds.\nPaillage.",
@@ -39,7 +39,7 @@
     {
         "id": "pdt",
         "nom": "Pommes de terre",
-        "image": "/images/pasdephoto.png",
+        "image": "/images/pdt.png",
         "variete": " Charlotte (primeur), Bintje (conservation), Amandine, Vitelotte",
         "semis": " Mi-mars sous voile (primeur).\nAvril (principale).\nTubercules germés, yeux vers haut.\n30cm plants, 60cm rangs, 10-15cm profondeur.",
         "plantation": "",
@@ -335,7 +335,30 @@
         "recolte": " Juillet à fin octobre.\nCueillir les grappes entières quand 2-3 fruits se détachent.\nDernières grappes vertes : les arracher avant les gelées et les faire mûrir au chaud, suspendues.",
         "climat": " Plus résistantes aux maladies et à la chaleur que les grosses tomates (les cerises supportent mieux les canicules sarthoises).\nOmbrage 30% si plus de 35°C.\nRentrer sous abri les plants de fin de saison.",
         "important": ""
+    },
+    {
+        "id": "vigne",
+        "nom": "Vigne",
+        "image": "/images/pasdephoto.png",
+        "variete": " Privilégier les variétés RÉSISTANTES aux maladies (indispensable en climat océanique humide) : Muscat Bleu (gros grains bleus parfumés, très rustique et productive — la référence des jardins de l'Ouest), Prior (rouge précoce sans pépins), Regina (blanche dorée sans pépins, sucrée), Vanessa (gros grains dorés), Phoenix (ancienne, fiable)\nÉviter les variétés vigneronnes classiques (Chasselas, Chardonnay) très sensibles au mildiou.",
+        "semis": " ",
+        "plantation": " : Novembre à mars (hors périodes de gel), idéalement en automne\nEmplacement définitif : MUR PLEIN SUD (sud ou sud-ouest) ou palisse/pergola abritée, à l'abri des vents froids\nSol profond, pierreux et TRÈS drainé, pH neutre à calcaire apprécié\n1,5-2m entre pieds\nCreuser un grand trou (50cm³), mélanger terre + compost, planter la greffe 5cm sous la surface, bien arroser\nPalisser immédiatement (le cep ne se tient pas seul).",
+        "entretien": "  Les 2 premières années : former le tronc (garder 1 baguette, supprimer le reste) et arroser en sécheresse (racines encore courtes)\nTaille d'hiver (déc-fév, hors gel) : courte (2-3 yeux sur les coursons) pour un cordon ou guyot simple\nEn vert (mai-juillet) : ébourgeonner, écimer, pincer à 2 feuilles au-dessus de la grappe, EFFEFFEUILLER autour des grappes (aération = meilleure maturation + anti-maladies)\nPailler le pied\nApporter du compost tous les 2-3 ans en hiver, jamais d'azote fort (feuillage au détriment du fruit).",
+        "recolte": " Septembre à octobre (les cépages précoces fin août si été chaud)\nLe raisin ne mûrit plus après la coupe : goûter 2-3 grains avant de couper la grappe (pédoncule qui brunit et se détache net)\nCouper au sécateur, conserver en grappes suspendues au frais (cave, garage) : plusieurs semaines.",
+        "climat": " Le défi en Sarthe = l'humidité (mildiou, oïdium, botrytis)\nD'où : variétés résistantes, palissage aéré, effeuillage des grappes, aucun arrosage du feuillage, taille hivernale qui aère la souche\nEn revanche les étés de plus en plus chauds et longs (changement climatique) permettent désormais une belle maturation des raisins de table dans la Sarthe — impensable il y a 30 ans\nLes hivers doux réduisent les risques de gel de souche (rustique -15°C une fois installée)\nProtéger les grappes mûres : guêpes, frelons, oiseaux (filets, pièges à guêpes loin des grappes).",
+        "important": " Première récolte : 2-3 ans après plantation (supprimer les 1res grappes les 2 premières années pour forcer la structure)\nPleine production à 4-5 ans\nDurée de vie : 30-50 ans."
+    },
+    {
+        "id": "amelanchiercanada",
+        "nom": "Amélanchier du Canada",
+        "image": "/images/pasdephoto.png",
+        "variete": " Honeywood (grosses baies sucrées, la plus courante), Smokey (très productive, baies moyennes), Northline (baies grosses, maturité précoce et groupée), Thiessen (très grosses baies, saveur forte), Martin (gros fruits, chair ferme), Pembina\nUn seul plant suffit (auto-fertile), mais 2 variétés différentes = récolte plus grosse et plus régulière.",
+        "semis": " ",
+        "plantation": " Oct-mars (racines nues, hors gel) ou conteneur toute l'année (hors périodes de gel)\nLe plus facile des petits fruits : tous types de sols (acide à calcaire, il s'adapte partout, contrairement au myrtillier !), soleil ou mi-ombre, même sols lourds et frais de la Sarthe\n2-3m entre plants\nCreuser 2x la motte, mélanger compost, planter au niveau du collet, arroser copieusement, pailler 10cm\nTuteurer la 1re année si vent.",
+        "entretien": " Quasi nul une fois installé (rustique -40°C, aucune maladie sérieuse, aucun traitement)\nSEUL SOIN VRAIMENT IMPORTANT : arroser régulièrement les 2 premières années (racines encore peu profondes) — 10-15L/semaine sans pluie, surtout l'été\nTaille légère en hiver (déc-fév hors gel) : aérer le centre, supprimer bois mort et vieilles branches ; il drageonne : rabattre les drageons indésirables au niveau du sol si haie non souhaitée\nCompost en surface chaque hiver\nPas d'engrais azoté (feuillage au détriment des fruits).",
+        "recolte": " Juin-juillet (avant les myrtilles !)\nBaies violet foncé, saveur entre myrtille et amande\nMûrissent TOUTES EN MÊME TEMPS (un seul passage, gros avantage)\nCroquer pour tester : la baie sucrée se détache toute seule\nFilet ANTI-OISEAUX indispensable dès coloration (les oiseaux les adorent encore plus que les cerises)\nFraîches 3-4 jours, congelées parfaites, excellentes en tarte/confiture/crus.",
+        "climat": " L'arbre le plus tolérant du jardin : -40°C, sécheresse modérée une fois installé, vent, sols lourds, mi-ombre — tout lui convient\nEn Sarthe, zéro souci hivernal\nSeuls points d'attention : gelées tardives sur la floraison précoce (avril-mai, sans réel danger car la floraison est échelonnée), canicules sur le jeune plant (paillage + arrosage), et feuillage ornemental rouge-orange magnifique en automne\nDurée de vie : 30 ans et plus.",
+        "important": " Jeune plant (cas typique : 1m à l'achat) : première récolte symbolique possible dès 2-3 ans, pleine production à 4-6 ans\nConserver la forme « bush » sur 3-4 charpentières ou le conduire en petit arbre sur tige\nLes premières années, sacrifier quelques baies au profit de la structure."
     }
-
 ]
 
