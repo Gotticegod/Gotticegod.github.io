@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <link rel="stylesheet" href="/CSS/main.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lasagnes</title>
+</head>
+
+<script src="/recettes/NbPersonnes.js" defer></script>
+<script src="/recettes/cuisinons.js" defer></script>
+<script src="/recettes/defiltuiles.js" defer></script>
+
+<body class="page-recettes">
+<div class="conteneur">
+     <!-- ******************* Ingrédients ******************* -->
+
+        <nav class="somm ingredients">
+            <!-- ******* valeurs initiales pour 1 personne ******* -->
+            <div id="ingr1" data-poids="25"></div>
+            <div id="ingr2" data-poids="0.25"></div>
+            <div id="ingr3" data-poids="125"></div>
+            <div id="ingr4" data-poids="0.125"></div>
+            <div id="ingr5" data-poids="87.5"></div>
+            <div id="ingr6" data-poids="31.25"></div>
+            <div id="ingr7" data-poids="0.5"></div>
+            <div id="ingr8" data-poids="62.5"></div>
+            <div id="ingr9" data-poids="0"></div>
+            <div id="ingr10" data-poids="0"></div>
+            <div id="ingr11" data-poids="0"></div>
+            <div id="ingr12" data-poids="0"></div>
+            <div id="ingr13" data-poids="0"></div>
+            <div id="ingr14" data-poids="0"></div>
+            <div id="ingr15" data-poids="0"></div>
+            <!-- ******* valeurs initiales pour 1 personne ******* -->
+            <h2>Ingrédients</h2>
+            <div class="barre-bp">
+                <div class="bp-g">
+                    <a href="/recettes/sale.html" class="bpgauche">&#10008<br>Retour</a>
+                </div>
+                <div class="cptnbpers">
+                    <button onclick="CalcPers(-1)">-</button>
+                    <span id="nbPersonnes">6</span>
+                    <button onclick="CalcPers(1)">+</button>
+                </div>
+                <div class="bp-d">
+                    <button type="button" class="bpdroit" id="bpCuisine" aria-pressed="false">&#9658<br>Lancer</button>
+                </div>
+            </div>
+            <h2>Personnes</h2>
+                <div class="liste-ingredients">
+                    <summary><img src="/recettes/ingr/gruyere.png" alt="Gruyere" loading="lazy"><span id="totingr1">150</span> g - Gruyère</summary>
+                    <summary><img src="/recettes/ingr/oignon.png" alt="Oignon" loading="lazy"><span id="totingr2">1.5</span> - Oignons</summary>
+                    <summary><img src="/recettes/ingr/bolognaise.png" alt="Bolognaise" loading="lazy"><span id="totingr3">750</span> g - Sauce Bolognaise</summary>
+                    <summary><img src="/recettes/ingr/patelasagnes.png" alt="Pate Lasagnes" loading="lazy"><span id="totingr4">1</span> paquet - Pate à Lasagnes</summary>
+                    <summary><img src="/recettes/ingr/boeufhache.png" alt="Boeuf Haché" loading="lazy"><span id="totingr5">525</span> g - Boeuf Haché</summary>
+                    <h2>Béchamel :</h2>
+                    <summary><img src="/recettes/ingr/beurresale.png" alt="Beurre salé" loading="lazy"><span id="totingr6">187.5</span> g - Beurre salé</summary>
+                    <summary><img src="/recettes/ingr/farine.png" alt="Farine" loading="lazy"><span id="totingr7">3</span> C à S - Farine</summary>
+                    <summary><img src="/recettes/ingr/lait.png" alt="Lait" loading="lazy"><span id="totingr8">375</span> mL - Lait</summary>
+                </div>
+                <button type="button" class="bp-replier" aria-expanded="true">Replier la liste</button>
+                <img class="photo-recette" src="/images/pasdephoto.png" alt="photo recette" loading="lazy">
+        </nav>
+    <!-- ******************* Ingrédients ******************* -->
+        <main>
+            <div class="cadre">
+                <p class="poub"></p>
+                <button type="button" class="fleche fleche--g" id="flecheG" aria-label="Étape précédente"></button>
+                <h1 class="titre-rec"> Lasagnes :</h1>
+                <button type="button" class="fleche fleche--d" id="flecheD" aria-label="Étape suivante"></button>
+                <p class="poub"></p>
+            </div>
+
+<p class="cptetapes" id="cptetapes" aria-live="polite"></p>            
+            <ol class="etapes" id="etapes">
+                    <li class="etape"> 
+                    <h2>Etape 1 :</h2>
+                        <p>- Préchauffer le four à 180°C</p>
+                        <p>- Couper les oignons en morceaux et les faire revenir dans l'huile d'olive</p>
+                        <p class="detail"><span id="totingrd2">1.5</span> - Oignons</p>
+                    </li>
+                    <li class="etape">   
+                        <h2>Etape 2 :</h2>
+                        <p>- Ajouter le boeuf haché</p>
+                        <p class="detail"><span id="totingrd5">525</span> g - Boeuf Haché</p>
+                    </li>
+                    <li class="etape">   
+                        <h2>Etape 3 :</h2>
+                        <p>- Une fois le boeuf bien cuit, ajouter la sauce bolognaise et bien mélanger</p>
+                        <p class="detail"><span id="totingrd3">750</span> g - Sauce Bolognaise</p>
+                    </li>
+                    <li class="etape">   
+                        <h2>Etape 4 - béchamel :</h2>
+                        <p>- Faire fondre le beurre à la casserole et ajouter la farine en mélangeant bien</p>
+                        <p class="detail"><span id="totingrd6">187.5</span> g - Beurre salé</p>
+                        <p class="detail"><span id="totingrd7">3</span> C à S - Farine</p>
+                    </li>
+                    <li class="etape">   
+                        <h2>Etape 5 - béchamel :</h2>
+                        <p>- Ajouter progressivement le lait</p>
+                        <p class="detail"><span id="totingrd8">375</span> mL - Lait</p>
+                    </li>
+                    <li class="etape">   
+                        <h2>Etape 6 :</h2>
+                        <p>- Ajouter la béchamel à la préparation de boeuf</p>
+                        <p class="detail"></p>
+                    </li>
+                    <li class="etape">   
+                        <h2>Etape 7 :</h2>
+                        <p>- Alterner une couche de boeuf préparé + une couche de pâte à Lasagnes</p>
+                        <p>- Finir par une couche de boeuf préparé pour éviter que le dessus ne brûle</p>
+                        <p class="detail"><span id="totingrd4">1</span> paquet - Pate à Lasagnes</p>
+                    </li>
+                    <li class="etape">   
+                        <h2>Etape 8 :</h2>
+                        <p>- Ajouter le gruyère</p>
+                        <p>- Enfourner pour 45 minutes à 180°C</p>
+                        <p class="detail"><span id="totingrd1">150</span> g - Gruyère</p>
+                    </li>
+            </ol>
+        </main>
+    </div>
+</body>    
+</html>

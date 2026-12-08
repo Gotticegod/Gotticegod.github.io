@@ -2,7 +2,7 @@
     {
         "id": "tomates",
         "nom": "Tomates",
-        "image": "/images/tomates.png",
+        "image": "/images/potager/tomates.png",
         "variete": "Cœur de Bœuf, Roma, Cerise, variétés anciennes résistantes chaleur",
         "semis": "Mi-fév à mars intérieur (20°C).\nRepiquage godets à 2 vraies feuilles.\nMise en place mi-mai après gelées",
         "plantation": "60-80cm entre pieds, 1m rangs.\nTuteurer immédiatement.\nPaillage 10cm.\nEnterrer 1/3 tige",
@@ -14,7 +14,7 @@
     {
         "id": "courgettes",
         "nom": "Courgettes",
-        "image": "/images/courgettes.png",
+        "image": "/images/potager/courgettes.png",
         "variete": "Noire de Milan, Gold Rush, Ronde de Nice, Cascador",
         "semis": "Mi-avril intérieur.\nPlein air mi-mai à mi-juin (sol plus de 15°C)",
         "plantation": "1m²/pied.\nButte compost.\nPaillage noir ou paille 15cm",
@@ -26,7 +26,7 @@
     {
         "id": "concombres",
         "nom": "Concombres",
-        "image": "/images/concombres.png",
+        "image": "/images/potager/concombres.png",
         "variete": " Vert Petit de Paris, Marketmore, Delikatess (cornichons)",
         "semis": " Mi-avril intérieur.\nPlein air mi-mai à mi-juin.",
         "plantation": " Tuteur obligatoire (filet/corde).\n50cm entre pieds.\nPaillage.",
@@ -39,7 +39,7 @@
     {
         "id": "pdt",
         "nom": "Pommes de terre",
-        "image": "/images/pdt.png",
+        "image": "/images/potager/pdt.png",
         "variete": " Charlotte (primeur), Bintje (conservation), Amandine, Vitelotte",
         "semis": " Mi-mars sous voile (primeur).\nAvril (principale).\nTubercules germés, yeux vers haut.\n30cm plants, 60cm rangs, 10-15cm profondeur.",
         "plantation": "",
@@ -51,7 +51,7 @@
     {
         "id": "radis",
         "nom": "Radis",
-        "image": "/images/pasdephoto.png",
+        "image": "/images/potager/radis.png",
         "variete": " 18 Jours, Gaudry, Rose de Chine, De Pentecôte",
         "semis": " Mi-fév à sept, tous les 15 jours.\nLignes 15cm, 1-2cm profondeur.",
         "plantation": "",
@@ -63,7 +63,7 @@
     {
         "id": "radishiver",
         "nom": "Radis d'hiver",
-        "image": "/images/pasdephoto.png",
+        "image": "/images/potager/radishiver.png",
         "variete": " Noir Long d'Hiver, Noir Rond, Rose d'Hiver de Chine, Violet de Gournay",
         "semis": " Août à mi-octobre (limite Sarthe).\nLignes 30cm, 2cm profondeur.\nÉclaircir à 10cm.",
         "plantation": "",
@@ -75,7 +75,7 @@
     {
         "id": "salades",
         "nom": "Salades",
-        "image": "/images/pasdephoto.png",
+        "image": "/images/potager/salades.png",
         "variete": " Printemps  Reine de Mai, Gotte.\nÉté  Crapaudine, Batavia, Romaine.\nHiver  Val d'Orge, Rougette de Montpellier.",
         "semis": " Fév à sept, échelonné tous les 15 jours.\n25cm entre pieds.",
         "plantation": "",
@@ -87,7 +87,7 @@
     {
         "id": "haricotsverts",
         "nom": "Haricots verts",
-        "image": "/images/pasdephoto.png",
+        "image": "/images/potager/haricotsverts.png",
         "variete": " Mangetout, Beurre, Sans parchemin (Borlot, Phaséole) Reine de Mai, Gotte.\nÉté  Crapaudine, Batavia, Romaine.\nHiver  Val d'Orge, Rougette de Montpellier.",
         "semis": " Mi-mai à mi-juillet (sol plus de 15°C).\nTous les 15 jours.\n40cm rangs, 10cm plants, 3-4cm profondeur.",
         "plantation": "",
@@ -99,7 +99,7 @@
     {
         "id": "carottes",
         "nom": "Carottes",
-        "image": "/images/pasdephoto.png",
+        "image": "/images/potager/carottes.png",
         "variete": " Nantaise (primeur), Touchon (goût), Noire Longue (conservation) Reine de Mai, Gotte.\nÉté  Crapaudine, Batavia, Romaine.\nHiver  Val d'Orge, Rougette de Montpellier.",
         "semis": " Mi-fév à juin (primeur).\nJuillet (conservation).\nSol fin sans cailloux.",
         "plantation": "",
@@ -111,7 +111,7 @@
     {
         "id": "melons",
         "nom": "Melons",
-        "image": "/images/pasdephoto.png",
+        "image": "/images/potager/melons.png",
         "variete": " Charentais, Petit Gris de Rennes (rustique), Cavaillon Reine de Mai, Gotte.\nÉté  Crapaudine, Batavia, Romaine.\nHiver  Val d'Orge, Rougette de Montpellier.",
         "semis": " Avril intérieur (25°C).\nPlein air mi-mai à juin sous voile.",
         "plantation": " 1m²/pied.\nPlein sud.\nPaillage noir (réchauffe sol).",
@@ -123,7 +123,7 @@
     {
         "id": "betteraves",
         "nom": "Betteraves",
-        "image": "/images/pasdephoto.png",
+        "image": "/images/potager/betteraves.png",
         "variete": " Rouge Plate d'Égypte, Ronde Rouge, Jaune, Blanche Reine de Mai, Gotte.\nÉté  Crapaudine, Batavia, Romaine.\nHiver  Val d'Orge, Rougette de Montpellier.",
         "semis": " Avril à juillet.\nLignes 30cm, 2-3cm profondeur.\nÉclaircir à 10cm.",
         "plantation": "",
@@ -135,7 +135,7 @@
     {
         "id": "mâche",
         "nom": "Mâche",
-        "image": "/images/pasdephoto.png",
+        "image": "/images/potager/mache.png",
         "variete": " Verte de Cambrai, Ronde Marolles, Grosse Graine Reine de Mai, Gotte.\nÉté  Crapaudine, Batavia, Romaine.\nHiver  Val d'Orge, Rougette de Montpellier.",
         "semis": " Août à octobre.\nVolée ou lignes 15cm.\nÉclaircir à 5cm.",
         "plantation": "",
@@ -147,7 +147,7 @@
     {
         "id": "poireaux",
         "nom": "Poireaux",
-        "image": "/images/pasdephoto.png",
+        "image": "/images/potager/poireaux.png",
         "variete": " Bleu de Solaise (hiver), Monstrueux d'Elbeuf (gros), Carantan Reine de Mai, Gotte.\nÉté  Crapaudine, Batavia, Romaine.\nHiver  Val d'Orge, Rougette de Montpellier.",
         "semis": " Fév-mars abri.\nMi-mai à juin pépinière.\nRepiquage juin-juillet.",
         "plantation": " Racines coupées à 10cm, feuilles à 15cm.\nTrou 15cm profond.\n15cm plants, 30cm rangs.",
@@ -159,7 +159,7 @@
     {
         "id": "chouxhiver",
         "nom": "Choux d'hiver",
-        "image": "/images/pasdephoto.png",
+        "image": "/images/potager/chouxhiver.png",
         "variete": " Choux de Bruxelles (Curlus), Choux frisés (Vert Dauphin), Milan (Dormillou)",
         "semis": " Mai-juin pépinière ombrée.\nPlantation juin-juillet.\n50cm entre pieds.",
         "plantation": "",
@@ -171,7 +171,7 @@
     {
         "id": "epinards",
         "nom": "Epinards",
-        "image": "/images/pasdephoto.png",
+        "image": "/images/potager/epinards.png",
         "variete": " Géant d'Hiver, Viking, Monstrueux de Viroflay",
         "semis": " Août-oct (hiver).\nFév-mars (printemps).\nLignes 25cm.\nÉclaircir à 15cm.",
         "plantation": "",
@@ -183,7 +183,7 @@
     {
         "id": "feves",
         "nom": "Fèves",
-        "image": "/images/pasdephoto.png",
+        "image": "/images/potager/feves.png",
         "variete": " Aquadulce (hiver), Sevillane, Super Marconi",
         "semis": " Oct-nov (hiver, Sarthe OK).\nFév-mars (printemps).\n5cm profondeur.\n20cm plants, 50cm rangs.",
         "plantation": "",
@@ -195,7 +195,7 @@
     {
         "id": "navets",
         "nom": "Navets",
-        "image": "/images/pasdephoto.png",
+        "image": "/images/potager/navets.png",
         "variete": " Rouge Plat Hâtif, Blanc Hâtif, De Nancy, Jaune Boule d'Or",
         "semis": " Mars-juin (printemps).\nAoût-oct (hiver).\nLignes 20cm.\nÉclaircir à 10cm.",
         "plantation": "",
@@ -207,7 +207,7 @@
     {
         "id": "oignonshiver",
         "nom": "Oignons d'hiver",
-        "image": "/images/pasdephoto.png",
+        "image": "/images/potager/oignonshiver.png",
         "variete": " Jaune Hâtif, Rouge de Brunswick, Blanche Hâtive",
         "semis": "",
         "plantation": " Sept-octobre en bulbilles.\n5cm profondeur.\n10cm plants, 25cm rangs.",
@@ -219,7 +219,7 @@
     {
         "id": "ail",
         "nom": "Ail (caïeux)",
-        "image": "/images/pasdephoto.png",
+        "image": "/images/potager/ail.png",
         "variete": " Violet de Cadours (automne), Blanc de Lomagne, Germidour (rose)",
         "semis": " Chaque gousse d'ail = 1 caïeu.\n1 tête = 8-12 caïeux.\n1 caïeu planté = 1 tête récoltée.",
         "plantation": " Oct-nov (ail violet).\nFév-mars (ail blanc).\nSéparer gousses.\nPointe vers le haut.\n2-3cm profondeur.\n10-15cm plants, 25cm rangs.",
@@ -231,7 +231,7 @@
     {
         "id": "echalotes",
         "nom": "Echalotes",
-        "image": "/images/pasdephoto.png",
+        "image": "/images/potager/echalotes.png",
         "variete": " Grise de Bretagne (Longor), Rouge de Jersey, Jaune de Hollande",
         "semis": "",
         "plantation": " Oct-nov (grise).\nFév-mars (couleur).\nBulbes entiers, pointe vers haut.\n3-4cm profondeur.\n15cm plants, 30cm rangs.",
@@ -243,7 +243,7 @@
     {
         "id": "lavande",
         "nom": "Lavande",
-        "image": "/images/pasdephoto.png",
+        "image": "/images/potager/lavande.png",
         "variete": " Lavande vraie/angustifolia (Hidcote, Munstead, Maillette — la plus rustique, -15°C), Lavandin (Grosso, super — plus grand, parfumintense), Lavande stéchécade (papillon, feuillage argenté)",
         "semis": " Possible mais long (stratification à froid 3-4 semaines au frigo avant semis de printemps).\nEn pratique, multiplier par bouturage (juil-août)ou marcottage (printemps) — bien plus fiable.",
         "plantation": " Mars-mai (printemps) ou sept-octobre (automne).\nPlein soleil impératif.\nSol pauvre, calcaire et TRÈS drainé (sabler/gravier enprofondeur, buttes sur terrain argileux sarthois).\n40-60cm entre pieds.\nNe jamais amender (ni compost ni fumier).",
@@ -255,7 +255,7 @@
     {
         "id": "thym",
         "nom": "Thym",
-        "image": "/images/pasdephoto.png",
+        "image": "/images/potager/thym.png",
         "variete": " Thym commun (feuilles pour cuisine), Thym citron (parfum citronné, un peu moins rustique), Thym serpolet (tapissant, rustique -20°C,couvre-sol et fleurs comestibles)",
         "semis": " Possible mais très lent (germination 2-4 semaines, plants fins).\nEn pratique  bouturage (juin-août), marcottage (tiges couchées au sol,printemps) ou division de touffe (mars ou sept-octobre) — bien plus simple et fiable.",
         "plantation": " Mars-mai (printemps) ou sept-octobre (automne).\nPlein soleil impératif.\nSol pauvre, calcaire et EXTRÊMEMENT drainé (mélange terre+ gros sable/gravier, sur butte en terrain argileux sarthois).\n25-30cm entre pieds.\nJamais de compost ni fumier (dilue le parfum, tue la plante).",
@@ -267,7 +267,7 @@
     {
         "id": "rhubarbe",
         "nom": "Rhubarbe",
-        "image": "/images/pasdephoto.png",
+        "image": "/images/potager/rhubarbe.png",
         "variete": " Victoria (verte rosée, très productive), Valentine (tiges rouges sans cuisson), Glaskin's Perpetual, Rouge Champagne/d'Édimbourg",
         "semis": "",
         "plantation": " Oct-obmars (hors périodes de gel).\nPlanter les couronnes (yeux pointant vers le haut, juste sous la surface) dans un sol profond, riche, bien amendé en compost/fumier mûr.\n1m²/pied.\nEmplacement définitif (vit 15 ans et plus).",
@@ -279,7 +279,7 @@
     {
         "id": "framboises",
         "nom": "Framboises",
-        "image": "/images/pasdephoto.png",
+        "image": "/images/potager/framboises.png",
         "variete": " Non-remontant (récolte juin-juillet) : Meeker, Tulameen, Willamette.\nRemontant (récolte sept-novembre + 1re vague juin) : Annabelle, Zeva Herbsternt, Marastol, Blissy.",
         "semis": "",
         "plantation": " Octobre à mars (racines nues idéales nov-déc).\nSol riche, bien drainé, soleil ou mi-ombre l'après-midi.\n1,5-2m entre rangs, 40-50cm sur le rang.\nPalisser sur fil de fer (2-3 niveaux).\nNe jamais planter là où il y a eu des framboisiers depuis 3-4 ans (rotation).",
@@ -291,7 +291,7 @@
     {
         "id": "fraises",
         "nom": "Fraises",
-        "image": "/images/pasdephoto.png",
+        "image": "/images/potager/fraises.png",
         "variete": " Non-remontantes (mai-juin) : Gariguette (parfum), Cléry (précoce, gros fruits), Mara des Bois (parfum fraise des bois).\n\nRemontantes/grimpantes (juillet-octobre) : Mount Everest, Cirafine, Mara des Bois (semi).",
         "semis": "",
         "plantation": " Sept-octobre = période idéale (reprise avant l'hiver, récolte dès mai).\nPrintemps possible (mars-avril) mais moins productif la 1re année.\nSol léger, riche, pH légèrement acide apprécié.\n25-30cm entre pieds, 40cm entre rangs.\nEntêter (couper les feuilles) les plants en motte à la plantation.",
@@ -303,7 +303,7 @@
     {
         "id": "ciboulette",
         "nom": "Ciboulette",
-        "image": "/images/pasdephoto.png",
+        "image": "/images/potager/ciboulette.png",
         "variete": " Ciboulette commune (fin fine), ciboulette à l'ail (parfum doux), ciboulette à grosses fleurs (fleurs comestibles)",
         "semis": "Mars-mai en châssis ou pleine terre (sol réchauffé, germination 2-3 semaines).\nMais le plus simple : diviser une touffe existante en mars ou septembre-octobre.",
         "plantation": " Vivace, 25cm entre touffes.\nSol riche, frais, bien drainé.\nSoleil ou mi-ombre.\nSe cultive très bien en pot (cuisine).",
@@ -315,7 +315,7 @@
     {
         "id": "persil",
         "nom": "Persil",
-        "image": "/images/pasdephoto.png",
+        "image": "/images/potager/persil.png",
         "variete": " Persil plat (Goa, plus parfumé), persil frisé (Vermont, décoratif), persil tubéreux (racines à cuisiner)",
         "semis": " Mars à août, en lignes 20-25cm, 1cm de profondeur.\nGermination TRÈS lente : 3-4 semaines (jusqu'à 6 si sol froid) — semer épais, ne pas paniquer.\nAstuce : laisser tremper les graines 24h à l'eau tiède avant semis.\nRepiquage facile (à faire jeune, pivot court).",
         "plantation": " Bisannuel : semé au printemps, il produit la 1re année, monte à graines la 2e année.\nSemer chaque année pour ne jamais en manquer.\nEmplacement mi-ombre toléré.\nSol riche, profond, frais.",
@@ -327,7 +327,7 @@
     {
         "id": "tomatescerises",
         "nom": "Tomates Cerises",
-        "image": "/images/pasdephoto.png",
+        "image": "/images/potager/tomatescerises.png",
         "variete": " Sweet 100 (très productive), Black Cherry (noire sucrée), Jaune/Jujifine (jaunes), Green Zebra (vertes acidulées), Tumbling Tom (retombante, balcon), varieties anciennes : Miel du Mexique, Phénix",
         "semis": " Mi-février à mars, intérieur 20-22°C.\nRepiquage en godets à 2 vraies feuilles.\nMise en place mi-mai après les gelées (ou fin avril sous abri voilé).",
         "plantation": " 50-60cm entre pieds (plus serré que les grosses tomates).\nEnterrer 1/3 de la tige.\nTuteurer dès la plantation (cordon, cage ou claie).\nPaillage 10cm obligatoire.",
@@ -339,7 +339,7 @@
     {
         "id": "vigne",
         "nom": "Vigne",
-        "image": "/images/pasdephoto.png",
+        "image": "/images/potager/vigne.png",
         "variete": " Privilégier les variétés RÉSISTANTES aux maladies (indispensable en climat océanique humide) : Muscat Bleu (gros grains bleus parfumés, très rustique et productive — la référence des jardins de l'Ouest), Prior (rouge précoce sans pépins), Regina (blanche dorée sans pépins, sucrée), Vanessa (gros grains dorés), Phoenix (ancienne, fiable)\nÉviter les variétés vigneronnes classiques (Chasselas, Chardonnay) très sensibles au mildiou.",
         "semis": " ",
         "plantation": " : Novembre à mars (hors périodes de gel), idéalement en automne\nEmplacement définitif : MUR PLEIN SUD (sud ou sud-ouest) ou palisse/pergola abritée, à l'abri des vents froids\nSol profond, pierreux et TRÈS drainé, pH neutre à calcaire apprécié\n1,5-2m entre pieds\nCreuser un grand trou (50cm³), mélanger terre + compost, planter la greffe 5cm sous la surface, bien arroser\nPalisser immédiatement (le cep ne se tient pas seul).",
@@ -351,7 +351,7 @@
     {
         "id": "amelanchiercanada",
         "nom": "Amélanchier du Canada",
-        "image": "/images/pasdephoto.png",
+        "image": "/images/potager/amelanchiercanada.png",
         "variete": " Honeywood (grosses baies sucrées, la plus courante), Smokey (très productive, baies moyennes), Northline (baies grosses, maturité précoce et groupée), Thiessen (très grosses baies, saveur forte), Martin (gros fruits, chair ferme), Pembina\nUn seul plant suffit (auto-fertile), mais 2 variétés différentes = récolte plus grosse et plus régulière.",
         "semis": " ",
         "plantation": " Oct-mars (racines nues, hors gel) ou conteneur toute l'année (hors périodes de gel)\nLe plus facile des petits fruits : tous types de sols (acide à calcaire, il s'adapte partout, contrairement au myrtillier !), soleil ou mi-ombre, même sols lourds et frais de la Sarthe\n2-3m entre plants\nCreuser 2x la motte, mélanger compost, planter au niveau du collet, arroser copieusement, pailler 10cm\nTuteurer la 1re année si vent.",
