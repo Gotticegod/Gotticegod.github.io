@@ -34,8 +34,8 @@ function CalcIngr(Nbpers) {
     
     for (let j = 1; j <= 15; j++) {
         if (ingr[j] > 0) {
-            document.getElementById("totingr" + j).textContent = (Nbpers * ingr[j]).toFixed(1);
-            document.getElementById("totingrd" + j).textContent = (Nbpers * ingr[j]).toFixed(1);
+            document.getElementById("totingr" + j).textContent = ((ingr[j] / 6) * Nbpers).toFixed(1);
+            document.getElementById("totingrd" + j).textContent = ((ingr[j] / 6) * Nbpers).toFixed(1);
         }
     }
 

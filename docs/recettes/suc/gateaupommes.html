@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <link rel="stylesheet" href="/CSS/main.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gâteau aux pommes</title>
+</head>
+
+<script src="/recettes/NbPersonnes.js" defer></script>
+<script src="/recettes/cuisinons.js" defer></script>
+<script src="/recettes/defiltuiles.js" defer></script>
+
+<body class="page-recettes">
+ <div class="conteneur">
+    <!-- ******************* Ingrédients ******************* -->
+
+        <nav class="somm ingredients">
+            <!-- ******* valeurs initiales pour 6 personnes ******* -->
+            <div id="ingr1" data-poids="100"></div>
+            <div id="ingr2" data-poids="100"></div>
+            <div id="ingr3" data-poids="1"></div>
+            <div id="ingr4" data-poids="200"></div>
+            <div id="ingr5" data-poids="1"></div>
+            <div id="ingr6" data-poids="4"></div>
+            <div id="ingr7" data-poids="5"></div>
+            <div id="ingr8" data-poids="0"></div>
+            <div id="ingr9" data-poids="0"></div>
+            <div id="ingr10" data-poids="0"></div>
+            <div id="ingr11" data-poids="0"></div>
+            <div id="ingr12" data-poids="0"></div>
+            <div id="ingr13" data-poids="0"></div>
+            <div id="ingr14" data-poids="0"></div>
+            <div id="ingr15" data-poids="0"></div>
+            <!-- ******* valeurs initiales pour 6 personnes ******* -->
+            <h2>Ingrédients</h2>
+             <div class="barre-bp">
+                <div class="bp-g">
+                    <a href="/recettes/sucre.html" class="bpgauche">&#10008<br>Retour</a>
+                </div>
+                <div class="cptnbpers">
+                    <button onclick="CalcPers(-1)">-</button>
+                    <span id="nbPersonnes">6</span>
+                    <button onclick="CalcPers(1)">+</button>
+                </div>
+                <div class="bp-d">
+                    <button type="button" class="bpdroit" id="bpCuisine" aria-pressed="false">&#9658<br>Lancer</button>
+                </div>
+            </div>
+            <h2>Personnes</h2>
+                <div class="liste-ingredients">
+                    <summary><img src="/images/recettes/ingr/beurresale.png" alt="Beurre salé" loading="lazy"><span id="totingr1"></span> g - Beurre salé</summary>
+                    <summary><img src="/images/recettes/ingr/sucre.png" alt="Sucre" loading="lazy"><span id="totingr2"></span> g - Sucre</summary>
+                    <summary><img src="/images/recettes/ingr/sucrevanille.png" alt="Sucre vanillé" loading="lazy"><span id="totingr3"></span> sachet - Sucre vanillé</summary>
+                    <summary><img src="/images/recettes/ingr/farine.png" alt="Farine" loading="lazy"><span id="totingr4"></span> g - Farine</summary>
+                    <summary><img src="/images/recettes/ingr/levurechimique.png" alt="Levure chimique" loading="lazy"><span id="totingr5"></span> sachet - Levure chimique</summary>
+                    <summary><img src="/images/recettes/ingr/oeuf.png" alt="Oeuf" loading="lazy"><span id="totingr6"></span> - Oeufs</summary>
+                    <summary><img src="/images/recettes/ingr/pomme.png" alt="Pomme" loading="lazy"><span id="totingr7"></span> - Pommes</summary>                
+                </div>
+                <button type="button" class="bp-replier" aria-expanded="true">Replier la liste</button>
+                <img class="photo-recette" src="/images/pasdephoto.png" alt="photo recette" loading="lazy">
+        </nav>
+        <!-- ******************* Ingrédients ******************* -->
+    
+        <main>
+            <div class="cadre">
+                <p class="poub"></p>
+                <button type="button" class="fleche fleche--g" id="flecheG" aria-label="Étape précédente"></button>
+                <h1 class="titre-rec"> Gâteau aux pommes :</h1>
+                <button type="button" class="fleche fleche--d" id="flecheD" aria-label="Étape suivante"></button>
+                <p class="poub"></p>
+            </div>
+                        
+            <p class="cptetapes" id="cptetapes" aria-live="polite"></p>            
+            <ol class="etapes" id="etapes">
+                    <li class="etape"> 
+                    <h2>Etape 1 :</h2>
+                        <p>- Préchauffer le four à 180°C</p>
+                        <p>- Ramollir le beurre et le mélanger avec la vanille et le sucre</p>
+                        <p class="detail"><span id="totingrd1"></span> g - Beurre salé</p>
+                        <p class="detail"><span id="totingrd3"></span> sachet - Sucre vanillé</p>
+                        <p class="detail"><span id="totingrd2"></span> g - Sucre</p>
+                    </li>
+                    <li class="etape">   
+                        <h2>Etape 2 :</h2>
+                        <p>- Battre les oeufs</p>
+                        <p>- Les ajouter à la préparation et bien mélanger</p>
+                        <p class="detail"><span id="totingrd6"></span> - Oeufs</p>
+                    </li>
+                    <li class="etape">   
+                        <h2>Etape 3 :</h2>
+                        <p>- Ajouter la farine et la levure</p>
+                        <p class="detail"><span id="totingrd4"></span> g - Farine</p>
+                        <p class="detail"><span id="totingrd5"></span> sachet - Levure chimique</p>
+                    </li>
+                    <li class="etape">
+                        <h2>Etape 4 :</h2>
+                        <p>- Eplucher et couper les pommes en dés</p>
+                        <p>- Les ajouter au mélange</p>
+                        <p class="detail"><span id="totingrd7"></span> - Pommes</p>
+                    </li>
+                    <li class="etape">
+                        <h2>Etape 5 :</h2>
+                        <p>- Beurrer et fariner un moule et verser la préparation à l'intérieur</p>
+                        <p class="detail"></p>
+                    </li>
+                    <li class="etape">
+                        <h2>Etape 6 :</h2>
+                        <p>- Mettre au four pour 30 à 45 minutes à 180°C</p>
+                        <p class="detail">Bien vérifier la cuisson en plantant la pointe du couteau au milieu : elle doit ressortir sèche</p>
+                    </li>
+            </ol>
+        </main>
+  
+    </div>
+</body>    
+</html>
