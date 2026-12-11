@@ -70,3 +70,16 @@ function CacherBpretour() {
         }
     }
 }
+
+// Vitesse défilement du cadre des news
+function reglerVitesse() {
+  const fen = document.querySelector('.fenetrenews');
+  const bloc = document.querySelector('.blocnews');
+  if (!fen || !bloc) return;
+
+  const vitesse = 15;    // px par seconde
+  const distance = bloc.scrollHeight + fen.clientHeight;
+  bloc.style.animationDuration = (distance / vitesse) + 's';
+}
+
+reglerVitesse();

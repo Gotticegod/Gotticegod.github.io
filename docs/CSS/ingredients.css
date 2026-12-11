@@ -7,7 +7,7 @@
     text-align: center;
     margin-top: 0;
     margin-bottom: 5px;
-    font-size: 2rem;
+    font-size: clamp(0.75rem, 10cqi, 5rem);
     color: #2c3e50;
     font-weight: bold;
 }
@@ -90,7 +90,7 @@
     padding: 6px 0;
     list-style: none; /* enlève la petite flèche par défaut */
     color: #e74c3c;
-    font-size: clamp(1.4rem, 2vw, 2rem);
+    font-size: clamp(1.25rem, 6cqi, 2.5rem);
 }
 .liste-ingredients {
     max-height: 1500px;           /* valeur > hauteur réelle du contenu */
@@ -132,16 +132,16 @@ img[src*="ingr/"] {
 .tip::after {
   content: attr(data-tip);
   position: absolute;
-  bottom: calc(100% + 8px);
+  /*bottom: calc(100% + 8px);*/
   left: 50%;
   transform: translateX(-50%);
-  width: max-content;
-  max-width: 220px;
+  /*width: max-content;*/
+  max-width: clamp(300px, 500px, 700px);
   padding: 8px 12px;
   border-radius: 6px;
   background: #1f2937;
   color: #f9fafb;
-  font-size: 0.82rem;
+  font-size: clamp(1.25rem, 6cqi, 2.5rem);
   line-height: 1.4;
   text-align: center;
   pointer-events: none;

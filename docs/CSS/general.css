@@ -83,10 +83,28 @@ main {
     border-radius: 20px; /* coins arrondis */
     height: fit-content; /* hauteur s'ajuste au contenu */
     top: 20px; /* position mini haut de l'écran */
-    margin-bottom: 20px;
-    padding-top: clamp(50px, 5vw, 80px);
+    padding-top: clamp(5px, 0.5vw, 8px);
     display: block;
 }
-.cadrenews .h2 {
+.cadrenews:hover .blocnews { animation-play-state: paused; } /* pause défilement au survol */
+.cadrenews h2 {
+    font-size: clamp(2rem, 3vw, 4rem);
     text-align: center;
+    Margin: 0px;
+}
+.fenetrenews {
+  height: 5.5rem;          /* la hauteur de texte visible que vous voulez */
+  overflow: hidden;        /* ce qui sort n'est pas affiché */
+}
+.blocnews {
+  animation: defile-news 18s linear infinite;
+  will-change: transform;
+}
+@keyframes defile-news {
+  from { transform: translateY(5.5rem); }
+  to   { transform: translateY(-100%); }
+}
+@media (prefers-reduced-motion: reduce) { /* suppression défilement pour accessibilité */
+  .blocnews { animation: none; }
+  .fenetrenews { height: auto; overflow-y: auto; }  /* le texte devient simplement scrollable */
 }
