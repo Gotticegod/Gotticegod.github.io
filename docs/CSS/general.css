@@ -70,3 +70,23 @@ main {
     outline: 3px solid #2c3e50;
     outline-offset: 2px;
 }
+
+/* ============================================================*/
+/* =============          NEWS ACCUEIL            =============*/
+/* ============================================================*/
+
+.cadrenews {
+    width: 100%;
+    background: rgba(204, 17, 17, 0.733); /* fond rouge avec 90% d'opacité */
+    padding: 10px; /* écart entre bord et intérieur */
+    border: 2px solid white;
+    border-radius: 20px; /* coins arrondis */
+    height: fit-content; /* hauteur s'ajuste au contenu */
+    top: 20px; /* position mini haut de l'écran */
+    margin-bottom: 20px;
+    padding-top: clamp(50px, 5vw, 80px);
+    display: block;
+}
+.cadrenews .h2 {
+    text-align: center;
+}
